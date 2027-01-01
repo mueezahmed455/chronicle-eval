@@ -1,0 +1,6 @@
+{"query_id": "q1", "retrieved_ids": ["d1", "d2", "d10", "d11", "d12"]}
+{"query_id": "q2", "retrieved_ids": ["d3", "d13", "d14", "d15", "d16"]}
+{"query_id": "q3", "retrieved_ids": ["d4", "d17", "d5", "d18", "d19"]}
+{"query_id": "q4", "retrieved_ids": ["d6", "d20", "d21", "d22", "d23"]}
+{"query_id": "q5", "retrieved_ids": ["d24", "d25", "d7", "d26", "d27"]}
+{"query_id": "q6", "retrieved_ids": ["d8", "d28", "d29", "d30", "d9"]}

@@ -1,0 +1,6 @@
+{"query_id": "q1", "relevant_ids": ["d1", "d2"]}
+{"query_id": "q2", "relevant_ids": ["d3"]}
+{"query_id": "q3", "relevant_ids": ["d4", "d5"]}
+{"query_id": "q4", "relevant_ids": ["d6"]}
+{"query_id": "q5", "relevant_ids": ["d7"]}
+{"query_id": "q6", "relevant_ids": ["d8", "d9"]}

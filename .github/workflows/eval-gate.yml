@@ -1,0 +1,39 @@
+name: eval-gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run unit tests
+        run: python3 -m unittest discover -v
+      - name: Run eval gate on passing fixture
+        run: |
+          python3 -m chronicle_eval.cli \
+            --golden fixtures/golden.jsonl \
+            --baseline fixtures/baseline.jsonl \
+            --candidate fixtures/candidate_pass.jsonl \
+            --k 5 \
+            --max-drop 0.02
+      - name: Verify regression fixture fails with exit code 1
+        run: |
+          set +e
+          python3 -m chronicle_eval.cli \
+            --golden fixtures/golden.jsonl \
+            --baseline fixtures/baseline.jsonl \
+            --candidate fixtures/candidate_regress.jsonl \
+            --k 5 \
+            --max-drop 0.02
+          code=$?
+          if [ "$code" -ne 1 ]; then
+            echo "Expected exit code 1, got $code"
+            exit 1
+          fi
