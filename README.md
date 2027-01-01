@@ -1,5 +1,7 @@
 # chronicle-eval
 
+[![eval-gate](https://github.com/mueezahmed455/chronicle-eval/actions/workflows/eval-gate.yml/badge.svg)](https://github.com/mueezahmed455/chronicle-eval/actions/workflows/eval-gate.yml)
+
 Golden-dataset JSONL CI regression gate and Markdown PR diff reporter for retrieval evaluation. Pure Python 3 standard library — zero external dependencies.
 
 ## Scope
